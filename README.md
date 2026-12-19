@@ -83,11 +83,35 @@ Everything profiled for Midpage is published on APIs.io rather than in this repo
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Midpage Webhooks](https://apis.io/asyncapis/midpage/midpage-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Midpage Agentic Access](https://apis.io/agentic-access/midpage/midpage-agentic-access/)
+
+#### JSON Schema (7)
+
+The data models the API reads and writes.
+
+- [CitationMatch](https://apis.io/schemas/midpage/midpage-citation-match/)
+- [CurrentUserResponse](https://apis.io/schemas/midpage/midpage-current-user-response/)
+- [DocketLookup](https://apis.io/schemas/midpage/midpage-docket-lookup/)
+- [DocketMatch](https://apis.io/schemas/midpage/midpage-docket-match/)
+- [OpinionFull](https://apis.io/schemas/midpage/midpage-opinion-full/)
+- [SearchRequest](https://apis.io/schemas/midpage/midpage-search-request/)
+- [SearchResponse](https://apis.io/schemas/midpage/midpage-search-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Midpage Context](https://apis.io/jsonld/midpage/midpage-context/)
 
 #### Collections (4)
 
@@ -98,12 +122,20 @@ Postman and Open Collection request collections.
 - [Midpage Legal Database Opinions Search API](https://apis.io/collections/midpage/open-midpage-search-api/)
 - [Midpage Legal Database Opinions User API](https://apis.io/collections/midpage/open-midpage-user-api/)
 
-#### Security (2)
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Midpage API Rules](https://apis.io/rules/midpage/midpage-rules/)
+
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Midpage Authentication](https://apis.io/security/midpage/midpage-authentication/)
 - [Midpage Domain Security](https://apis.io/security/midpage/midpage-domain-security/)
+- [Midpage Trust Center](https://apis.io/security/midpage/midpage-trust-center/)
+- [Midpage Vulnerability Disclosure](https://apis.io/security/midpage/midpage-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
@@ -129,23 +161,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.midpage.ai/)
 - [Documentation](https://midpage-docs.apidocumentation.com/)
+- [Getting started](https://docs.midpage.ai/index)
+- [API reference](https://docs.midpage.ai/llms-full.txt)
 - [Pricing](https://www.midpage.ai/pricing)
 - [Blog](https://www.midpage.ai/blog)
+- [Security](https://www.midpage.ai/security)
+- [Compliance](https://www.midpage.ai/security)
+- [Terms of service](https://www.midpage.ai/terms-and-conditions)
+- [Privacy policy](https://www.midpage.ai/privacy-policy)
+- [Status](https://status.midpage.ai)
 
 ## API Evangelist rating
 
-**Kin Score 30.9** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 31.6** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 53.9 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Contract quality | 58.7 |
+| Contract governance | 13.6 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 31.6 |
+| Access clarity | 25.5 |
 
-**Agent readiness 22.9** — agent-aware
+**Agent readiness 22.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -168,8 +207,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/midpage/](https://apis.io/providers/midpage/).
 
